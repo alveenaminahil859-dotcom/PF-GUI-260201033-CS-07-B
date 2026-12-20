@@ -1,34 +1,56 @@
-# PF GUI Assignment — Enchanted Mushroom Cottage
+# PF GUI Assignment – Enchanted Mushroom Cottage
 
-**Student:** Alveena Minahil  
+**Name:** Alveena Minahil  
 **Registration No.:** 260201033  
-**Section:** CS-07 B  
-**GUI Library:** OpenGL with FreeGLUT
+**Section:** CS-07 B
 
-## Features
-- Original 24×24 pixel artwork stored in a 2D integer array.
-- 10 palette codes (0–9), including the background.
-- Five bordered regions: outer frame, header, canvas, legend/statistics, and footer.
-- Nested loops render the artwork cell by cell.
-- A switch statement maps palette codes to colors.
-- Pixel totals and summary statistics are calculated by scanning the 2D array.
+## About the Project
 
-## Build (MSYS2 UCRT64)
-Open the **MSYS2 UCRT64** terminal in this folder and run:
+This project is a pixel-art design of a small mushroom cottage. It is made using C++ and OpenGL with FreeGLUT.
+
+The artwork is created on a 24 × 24 grid. Each cell of the grid contains a number that represents a particular colour.
+
+## Main Features
+
+- 24 × 24 pixel-art grid
+- 10 colour codes
+- Mushroom cottage design
+- Colour legend with pixel counts
+- Total artwork pixels and colour statistics
+- Student information displayed in the footer
+
+## Programming Concepts Used
+
+- Two-dimensional arrays
+- Nested for loops
+- Functions
+- Switch statement
+- Conditional statements
+
+## Requirements
+
+- C++
+- MSYS2 UCRT64
+- OpenGL
+- FreeGLUT
+
+## How to Compile
+
+Open the MSYS2 UCRT64 terminal in the project folder and run:
 
 ```bash
 g++ main.cpp -o PF-GUI-260201033.exe -lfreeglut -lopengl32 -lglu32
 ```
 
-## Run
+## How to Run
 
 ```bash
 ./PF-GUI-260201033.exe
 ```
 
-If Windows reports a missing DLL, make sure the MSYS2 UCRT64 `bin` folder is available on PATH, or place the required FreeGLUT runtime DLL beside the executable.
+## Project Files
 
-## Submission reminders
-- Run the program and save a screenshot as `output.png`.
-- Include the compiled `.exe` and any required DLLs in the public GitHub repository.
-- Submit the public repository URL on the university portal and demonstrate the program live.
+- `main.cpp` – Source code
+- `PF-GUI-260201033.exe` – Compiled application
+- `output.png` – Screenshot of the running program
+- `README.md` – Project information and instructions
